@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مكتبة أهل السنة والجماعة</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #1a5f2a 0%, #0d3320 100%);
+            min-height: 100vh;
+            color: #fff;
+        }
+        .container { max-width: 1200px; margin: 0 auto; padding: 20px; }
+        header {
+            text-align: center;
+            padding: 40px 20px;
+            background: rgba(0,0,0,0.3);
+            border-radius: 20px;
+            margin-bottom: 30px;
+        }
+        header h1 { font-size: 2.5em; margin-bottom: 10px; }
+        header p { font-size: 1.2em; opacity: 0.9; }
+        .section {
+            background: rgba(255,255,255,0.1);
+            border-radius: 15px;
+            padding: 25px;
+            margin-bottom: 25px;
+            backdrop-filter: blur(10px);
+        }
+        .section h2 {
+            color: #ffd700;
+            font-size: 1.8em;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #ffd700;
+            padding-bottom: 10px;
+        }
+        .books-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 15px;
+        }
+        .book-card {
+            background: rgba(255,255,255,0.15);
+            padding: 15px;
+            border-radius: 10px;
+            transition: all 0.3s;
+            cursor: pointer;
+            text-decoration: none;
+            color: #fff;
+            display: block;
+        }
+        .book-card:hover {
+            background: rgba(255,255,255,0.25);
+            transform: translateY(-5px);
+        }
+        .book-card h3 { font-size: 1.1em; margin-bottom: 5px; color: #90ee90; }
+        .book-card p { font-size: 0.9em; opacity: 0.8; }
+        .quran-section {
+            background: linear-gradient(135deg, #2d5a27 0%, #1a3a1a 100%);
+            text-align: center;
+            padding: 40px;
+        }
+        .quran-links {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 20px;
+        }
+        .quran-links a {
+            background: #ffd700;
+            color: #1a5f2a;
+            padding: 12px 25px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: all 0.3s;
+        }
+        .quran-links a:hover { background: #fff; transform: scale(1.05); }
+        footer {
+            text-align: center;
+            padding: 30px;
+            opacity: 0.7;
+        }
+        @media (max-width: 768px) {
+            header h1 { font-size: 1.8em; }
+            .books-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🕌 مكتبة أهل السنة والجماعة</h1>
+            <p>كتب العقيدة والتفسير والعلماء المشايخ — مجانية للجميع</p>
+        </header>
+
+        <!-- القرآن الكريم -->
+        <div class="section quran-section">
+            <h2>📖 القرآن الكريم</h2>
+            <p>اقرأ واستمع إلى القرآن الكريم من المصادر الموثوقة</p>
+            <div class="quran-links">
+                <a href="https://quran.com" target="_blank">📖 قراءة القرآن (Quran.com)</a>
+                <a href="https://surahquran.com" target="_blank">🔊 استماع للقرآن</a>
+                <a href="https://tafsir.app" target="_blank">📚 تفسير القرآن</a>
+                <a href="https://quran.ksu.edu.sa" target="_blank">🎧 المصحف المرتل</a>
+            </div>
+        </div>
+
+        <!-- كتب العقيدة -->
+        <div class="section">
+            <h2>📕 كتب العقيدة</h2>
+            <div class="books-grid">
+                <a class="book-card" href="https://ar.islamway.net/book/1706" target="_blank">
+                    <h3>📘 ثلاثة الأصول وأدلتها</h3>
+                    <p>الشيخ محمد بن عبد الوهاب</p>
+                </a>
+                <a class="book-card" href="https://ar.islamway.net/book/1707" target="_blank">
+                    <h3>📘 الأصول الستة</h3>
+                    <p>الشيخ محمد بن عبد الوهاب</p>
+                </a>
+                <a class="book-card" href="https://ar.islamway.net/book/1708" target="_blank">
+                    <h3>📘 قواعد الأربع</h3>
+                    <p>الشيخ محمد بن عبد الوهاب</p>
+                </a>
+                <a class="book-card" href="https://ar.islamway.net/book/1709" target="_blank">
+                    <h3>📘 نواقض الإسلام</h3>
+                    <p>الشيخ محمد بن عبد الوهاب</p>
+                </a>
+                <a class="book-card" href="https://ar.islamway.net/book/1710" target="_blank">
+                    <h3>📘 كشف الشبهات</h3>
+                    <p>الشيخ محمد بن عبد الوهاب</p>
+                </a>
+                <a class="book-card" href="https://ar.islamway.net/book/1711" target="_blank">
+                    <h3>📘 الأصول الثلاثة ويليها فوائد</h3>
+                    <p>الشيخ محمد بن عبد الوهاب</p>
+                </a>
+                <a class="book-card" href="https://ar.islamway.net/book/1712" target="_blank">
+                    <h3>📘 العقيدة الواسطية</h3>
+                    <p>الشيخ ابن تيمية</p>
+                </a>
+                <a class="book-card" href="https://ar.islamway.net/book/1713" target="_blank">
+                    <h3>📘 العقيدة الطحاوية</h3>
+                    <p>الإمام الطحاوي</p>
+                </a>
+                <a class="book-card" href="https://ar.islamway.net/book/1714" target="_blank">
+                    <h3>📘 كتاب التوحيد</h3>
+                    <p>الشيخ محمد بن عبد الوهاب</p>
+                </a>
+                <a class="book-card" href="https://ar.islamway.net/book/1715" target="_blank">
+                    <h3>📘 فتح المجيد لشرح كتاب التوحيد</h3>
+                    <p>الشيخ صالح الفوزان</p>
+                </a>
+            </div>
+        </div>
+
+        <!-- كتب التفسير -->
+        <div class="section">
+            <h2>📗 كتب التفسير</h2>
+            <div class="books-grid">
+                <a class="book-card" href="https://ar.islamway.net/book/1716" target="_blank">
+                    <h3>📘 تفسير القرآن العظيم (ابن كثير)</h3>
+                    <p>الإمام ابن كثير</p>
+                </a>
+                <a class="book-card" href="https://ar.islamway.net/book/1717" target="_blank">
+                    <h3>📘 تفسير السعدي</h3>
+                    <p>الشيخ عبد الرحمن السعدي</p>
+                </a>
+                <a class="book-card" href="https://ar.islamway.net/book/1718" target="_blank">
+                    <h3>📘 تفسير ابن عثيمين</h3>
+                    <p>الشيخ محمد بن صالح العثيمين</p>
+                </a>
+                <a class="book-card" href="https://ar.islamway.net/book/1719" target="_blank">
+                    <h3>📘 تفسير ابن عثيمين (الجامع)</h3>
+                    <p>الشيخ محمد بن صالح العثيمين</p>
+                </a>
+                <a class="book-card" href="https://ar.islamway.net/book/1720" target="_blank">
+                    <h3>📘 تفسير ابن القيم</h3>
+                    <p>ابن القيم الجوزية</p>
+                </a>
+            </div>
+        </div>
+
+        <!-- كتب الشيخ محمد بن عبد الوهاب -->
+        <div class="section">
+            <h2>📘 كتب الشيخ محمد بن عبد الوهاب</h2>
+            <div class="books-grid">
+                <a class="book-card" href="https://ar.islamway.net/book/1706" target="_blank">
+                    <h3>📘 ثلاثة الأصول وأدلتها</h3>
+                    <p>أساس العقيدة الإسلامية</p>
+                </a>
+                <a class="book-card" href="https://ar.islamway.net/book/1707" target="_blank">
+                    <h3>📘 الأصول الستة</h3>
+                    <p>أصول الدين الأساسية</p>
+                </a>
+                <a class="book-card" href="https://ar.islamway.net/book/1708" target="_blank">
+                    <h3>📘 قواعد الأربع</h3>
+                    <p>قواعد مهمة في العقيدة</p>
+                </a>
+                <a class="book-card" href="https://ar.islamway.net/book/1709" target="_blank">
+                    <h3>📘 نواقض الإسلام</h3>
+                    <p>ما ينقض الإسلام</p>
+                </a>
+                <a class="book-card" href="https://ar.islamway.net/book/1710" target="_blank">
+                    <h3>📘 كشف الشبهات</h3>
+                    <p>رد الشبهات حول التوحيد</p>
+                </a>
+                <a class="book-card" href="https://ar.islamway.net/book/1711" target="_blank">
+                    <h3>📘 الأصول الثلاثة ويليها فوائد</h3>
+                    <p>ثلاثة أسئلة مهمة</p>
+                </a>
+                <a class="book-card" href="https://ar.islamway.net/book/1714" target="_blank">
+                    <h3>📘 كتاب التوحيد</h3>
+                    <p>كتاب التوحيد وشرحه</p>
+                </a>
+            </div>
+        </div>
+
+        <!-- كتب الشيخ صالح الفوزان -->
+        <div class="section">
+            <h2>📙 كتب الشيخ صالح الفوزان</h2>
+            <div class="books-grid">
+                <a class="book-card" href="https://ar.islamway.net/book/1715" target="_blank">
+                    <h3>📘 فتح المجيد لشرح كتاب التوحيد</h3>
+                    <p>شرح كتاب التوحيد</p>
+                </a>
+                <a class="book-card" href="https://ar.islamway.net/book/1721" target="_blank">
+                    <h3>📘 شرح العقيدة الواسطية</h3>
+                    <p>شرح ممتاز للعقيدة الواسطية</p>
+                </a>
+                <a class="book-card" href="https://ar.islamway.net/book/1722" target="_blank">
+                    <h3>📘 شرح الأربعين النووية</h3>
+                    <p>شرح الأحاديث النووية</p>
+                </a>
+                <a class="book-card" href="https://ar.islamway.net/book/1723" target="_blank">
+                    <h3>📘 شرح الأصول الثلاثة</h3>
+                    <p>شرح الأصول الثلاثة</p>
+                </a>
+                <a class="book-card" href="https://ar.islamway.net/book/1724" target="_blank">
+                    <h3>📘 شرح ثلاثة الأصول</h3>
+                    <p>شرح مفصل لثلاثة الأصول</p>
+                </a>
+                <a class="book-card" href="https://ar.islamway.net/book/1725" target="_blank">
+                    <h3>📘 أحكام التجويد</h3>
+                    <p>أحكام التجويد للقرآن</p>
+                </a>
+                <a class="book-card" href="https://ar.islamway.net/book/1726" target="_blank">
+                    <h3>📘 التوحيد وآثاره على الحياة الإنسانية</h3>
+                    <p>أثر التوحيد في الحياة</p>
+                </a>
+            </div>
+        </div>
+
+        <!-- كتب الشيخ صالح بن عثيمين -->
+        <div class="section">
+            <h2>📗 كتب الشيخ صالح بن عثيمين</h2>
+            <div class="books-grid">
+                <a class="book-card" href="https://ar.islamway.net/book/1717" target="_blank">
+                    <h3>📘 تفسير السعدي (تعليقات)</h3>
+                    <p>تعليقات على تفسير السعدي</p>
+                </a>
+                <a class="book-card" href="https://ar.islamway.net/book/1718" target="_blank">
+                    <h3>📘 تفسير ابن عثيمين</h3>
+                    <p>تفسير القرآن الكريم</p>
+                </a>
+                <a class="book-card" href="https://ar.islamway.net/book/1727" target="_blank">
+                    <h3>📘 شرح العقيدة الطحاوية</h3>
+                    <p>شرح ممتاز للعقيدة الطحاوية</p>
+                </a>
+                <a class="book-card" href="https://ar.islamway.net/book/1728" target="_blank">
+                    <h3>📘 شرح الأربعين النووية</h3>
+                    <p>شرح الأحاديث النووية</p>
+                </a>
+                <a class="book-card" href="https://ar.islamway.net/book/1729" target="_blank">
+                    <h3>📘 شرح رياض الصالحين</h3>
+                    <p>شرح رياض الصالحين</p>
+                </a>
+                <a class="book-card" href="https://ar.islamway.net/book/1730" target="_blank">
+                    <h3>📘 شرح صحيح البخاري</h3>
+                    <p>شرح صحيح البخاري</p>
+                </a>
+                <a class="book-card" href="https://ar.islamway.net/book/1731" target="_blank">
+                    <h3>📘 شرح صحيح مسلم</h3>
+                    <p>شرح صحيح مسلم</p>
+                </a>
+                <a class="book-card" href="https://ar.islamway.net/book/1732" target="_blank">
+                    <h3>📘 شرح زاد المستقنع</h3>
+                    <p>شرح زاد المستقنع في الفقه</p>
+                </a>
+                <a class="book-card" href="https://ar.islamway.net/book/1733" target="_blank">
+                    <h3>📘 القول المفيد على كتاب التوحيد</h3>
+                    <p>شرح كتاب التوحيد</p>
+                </a>
+                <a class="book-card" href="https://ar.islamway.net/book/1734" target="_blank">
+                    <h3>📘 شرح الأجرومية</h3>
+                    <p>شرح متن الأجرومية</p>
+                </a>
+            </div>
+        </div>
+
+        <!-- كتب الشيخ ناصر الدين الألباني -->
+        <div class="section">
+            <h2>📕 كتب الشيخ ناصر الدين الألباني</h2>
+            <div class="books-grid">
+                <a class="book-card" href="https://ar.islamway.net/book/1735" target="_blank">
+                    <h3>📘 صحيح الأذكار</h3>
+                    <p>الأذكار اليومية الصحيحة</p>
+                </a>
+                <a class="book-card" href="https://ar.islamway.net/book/1736" target="_blank">
+                    <h3>📘 السلسلة الصحيحة</h3>
+                    <p>الأحاديث الصحيحة المسندة</p>
+                </a>
+                <a class="book-card" href="https://ar.islamway.net/book/1737" target="_blank">
+                    <h3>📘 السلسلة الضعيفة</h3>
+                    <p>الأحاديث الضعيفة والموضوعة</p>
+                </a>
+                <a class="book-card" href="https://ar.islamway.net/book/1738" target="_blank">
+                    <h3>📘 صحيح الترغيب والترهيب</h3>
+                    <p>الأحاديث الصحيحة من الترغيب</p>
+                </a>
+                <a class="book-card" href="https://ar.islamway.net/book/1739" target="_blank">
+                    <h3>📘 صحيح الجامع الصغير وزيادته</h3>
+                    <p>الأحاديث الصحيحة المختصرة</p>
+                </a>
+                <a class="book-card" href="https://ar.islamway.net/book/1740" target="_blank">
+                    <h3>📘 صحيح ابن ماجه</h3>
+                    <p>الأحاديث الصحيحة من ابن ماجه</p>
+                </a>
+                <a class="book-card" href="https://ar.islamway.net/book/1741" target="_blank">
+                    <h3>📘 ضعيف الترغيب والترهيب</h3>
+                    <p>الأحاديث الضعيفة من الترغيب</p>
+                </a>
+                <a class="book-card" href="https://ar.islamway.net/book/1742" target="_blank">
+                    <h3>📘 ضعيف الجامع الصغير</h3>
+                    <p>الأحاديث الضعيفة المختصرة</p>
+                </a>
+                <a class="book-card" href="https://ar.islamway.net/book/1743" target="_blank">
+                    <h3>📘 مشكاة المصابيح</h3>
+                    <p>تخريج الأحاديث</p>
+                </a>
+                <a class="book-card" href="https://ar.islamway.net/book/1744" target="_blank">
+                    <h3>📘 صفة صلاة النبي ﷺ</h3>
+                    <p>كتاب مهم في صفة الصلاة</p>
+                </a>
+            </div>
+        </div>
+
+        <!-- كتب الشيخ عبد العزيز بن باز -->
+        <div class="section">
+            <h2>📙 كتب الشيخ عبد العزيز بن باز</h2>
+            <div class="books-grid">
+                <a class="book-card" href="https://ar.islamway.net/book/1745" target="_blank">
+                    <h3>📘 التحذير من البدع</h3>
+                    <p>التحذير من البدع والضلالات</p>
+                </a>
+                <a class="book-card" href="https://ar.islamway.net/book/1746" target="_blank">
+                    <h3>📘 شرح العقيدة الطحاوية</h3>
+                    <p>شرح العقيدة الطحاوية</p>
+                </a>
+                <a class="book-card" href="https://ar.islamway.net/book/1747" target="_blank">
+                    <h3>📘 فتاوى نور على الدرب</h3>
+                    <p>مجموعة الفتاوى المهمة</p>
+                </a>
+                <a class="book-card" href="https://ar.islamway.net/book/1748" target="_blank">
+                    <h3>📘 شرح كتاب التوحيد</h3>
+                    <p>شرح كتاب التوحيد</p>
+                </a>
+                <a class="book-card" href="https://ar.islamway.net/book/1749" target="_blank">
+                    <h3>📘 التوحيد والعقيدة</h3>
+                    <p>كتاب في التوحيد والعقيدة</p>
+                </a>
+                <a class="book-card" href="https://ar.islamway.net/book/1750" target="_blank">
+                    <h3>📘 الأحكام الشرعية في الأضحية</h3>
+                    <p>أحكام الأضحية</p>
+                </a>
+                <a class="book-card" href="https://ar.islamway.net/book/1751" target="_blank">
+                    <h3>📘 حكم من قال بأن القرآن مخلوق</h3>
+                    <p>رد على القائلين بخلق القرآن</p>
+                </a>
+                <a class="book-card" href="https://ar.islamway.net/book/1752" target="_blank">
+                    <h3>📘 شرح الأربعين النووية</h3>
+                    <p>شرح الأحاديث النووية</p>
+                </a>
+            </div>
+        </div>
+
+        <!-- كتب مشايخ أخرى -->
+        <div class="section">
+            <h2>📚 كتب مشايخ أهل السنة والجماعة</h2>
+            <div class="books-grid">
+                <a class="book-card" href="https://ar.islamway.net/book/1753" target="_blank">
+                    <h3>📘 العقيدة السفارينية</h3>
+                    <p>الشيخ محمد بن أحمد السفاريني</p>
+                </a>
+                <a class="book-card" href="https://ar.islamway.net/book/1754" target="_blank">
+                    <h3>📘 لمع الأدلة في قواعد عقائد أهل السنة</h3>
+                    <p>الإمام عبد القادر الجيلاني</p>
+                </a>
+                <a class="book-card" href="https://ar.islamway.net/book/1755" target="_blank">
+                    <h3>📘 الاعتصام بالكتاب والسنة</h3>
+                    <p>الشيخ محمد بن جميل زينو</p>
+                </a>
+                <a class="book-card" href="https://ar.islamway.net/book/1756" target="_blank">
+                    <h3>📘 منهج السالكين</h3>
+                    <p>الشيخ ابن عثيمين</p>
+                </a>
+                <a class="book-card" href="https://ar.islamway.net/book/1757" target="_blank">
+                    <h3>📘 شرح حديث جبريل</h3>
+                    <p>الشيخ صالح الفوزان</p>
+                </a>
+                <a class="book-card" href="https://ar.islamway.net/book/1758" target="_blank">
+                    <h3>📘 شرح كتاب الإيمان</h3>
+                    <p>الشيخ ابن عثيمين</p>
+                </a>
+                <a class="book-card" href="https://ar.islamway.net/book/1759" target="_blank">
+                    <h3>📘 شرح كتاب العلم</h3>
+                    <p>الشيخ ابن عثيمين</p>
+                </a>
+                <a class="book-card" href="https://ar.islamway.net/book/1760" target="_blank">
+                    <h3>📘 شرح كتاب الطهارة</h3>
+                    <p>الشيخ ابن عثيمين</p>
+                </a>
+                <a class="book-card" href="https://ar.islamway.net/book/1761" target="_blank">
+                    <h3>📘 شرح كتاب الصلاة</h3>
+                    <p>الشيخ ابن عثيمين</p>
+                </a>
+                <a class="book-card" href="https://ar.islamway.net/book/1762" target="_blank">
+                    <h3>📘 شرح كتاب الزكاة</h3>
+                    <p>الشيخ ابن عثيمين</p>
+                </a>
+                <a class="book-card" href="https://ar.islamway.net/book/1763" target="_blank">
+                    <h3>📘 شرح كتاب الصيام</h3>
+                    <p>الشيخ ابن عثيمين</p>
+                </a>
+                <a class="book-card" href="https://ar.islamway.net/book/1764" target="_blank">
+                    <h3>📘 شرح كتاب الحج</h3>
+                    <p>الشيخ ابن عثيمين</p>
+                </a>
+            </div>
+        </div>
+
+        <footer>
+            <p>🕌 مكتبة أهل السنة والجماعة — مجانية للجميع</p>
+            <p>جميع الكتب مأخوذة من مصادر موثوقة ومواقع رسمية</p>
+        </footer>
+    </div>
+</body>
+</html>
